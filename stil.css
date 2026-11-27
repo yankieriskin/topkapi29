@@ -357,7 +357,12 @@ dialog.pencere::backdrop { background: rgba(10,12,15,.9); }
     padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
     background: var(--murekkep); border-top: 1px solid #2C3038;
   }
-  .alt-cubuk .dugme { padding: 0 12px; }
+  .alt-cubuk .dugme { padding: 0 12px; white-space: nowrap; }
+  .giris::after {
+    background:
+      linear-gradient(180deg, rgba(14,16,20,.55) 0%, rgba(14,16,20,0) 18%),
+      linear-gradient(0deg, rgba(14,16,20,.95) 0%, rgba(14,16,20,.85) 45%, rgba(14,16,20,.45) 70%, rgba(14,16,20,0) 90%);
+  }
   body { padding-bottom: 80px; }
   .giris-icerik { padding-bottom: 104px; }
   .giris-icerik .kap { gap: 18px; }
